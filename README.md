@@ -23,6 +23,10 @@ Projeto desenvolvido em Java utilizando Swing e Maven.
 2. Abra o projeto no NetBeans.
 3. Execute a classe principal `TelaIdade`.
 
+## Tela da Aplicação
+
+![Calculadora de Idade](screenshot.png)
+
 ## Autor
 
 José Clecio Batista da Silva
